@@ -29,4 +29,7 @@ delete notes[index]
         message:"notes deleted successfully"
     })
 })
+app.get("/", (req, res) => {
+    res.send("Backend server is running successfully!");
+});
 module.exports=app
